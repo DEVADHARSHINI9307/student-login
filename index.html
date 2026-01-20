@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="dark-btn" onclick="toggleDark()">🌙</button>
+
+<div class="container" id="loginPage">
+    <div class="login-card">
+        <h1>Student Portal</h1>
+        <p class="subtitle">Login to continue</p>
+
+        <input type="text" id="username" placeholder="Username">
+
+        <div class="password-box">
+            <input type="password" id="password" placeholder="Password">
+            <span onclick="togglePassword()">👁️</span>
+        </div>
+
+        <button onclick="login()">Login</button>
+        <p id="message"></p>
+    </div>
+</div>
+
+<div class="dashboard" id="dashboard">
+    <h1>Student Dashboard</h1>
+
+    <div class="card">
+        <h3>Student Details</h3>
+        <p><b>Name:</b> <span id="name"></span></p>
+        <p><b>Student ID:</b> <span id="sid"></span></p>
+        <p><b>Department:</b> <span id="dept"></span></p>
+    </div>
+
+    <div class="card">
+        <h3>Academic Info</h3>
+        <p><b>Subjects:</b> Data Structures, DBMS, OS</p>
+        <p><b>Attendance:</b> 85%</p>
+    </div>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
